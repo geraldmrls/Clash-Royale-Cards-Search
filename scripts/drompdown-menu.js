@@ -6,11 +6,24 @@ import { getCards } from "./get-cards.js";
 // global variables
 const dropdopwn = document.querySelector(".js-dropdown");
 
+// buttons container
 const buttonsContainer = document.querySelector(".js-buttons-container");
-
 
 // select dropdopwn menu
 export function changeDropdown(data){
+
+
+
+  // GLOBAL VARIABESL FRO THE FUNCTION
+  const commonCardsList = getCards(data, "common");
+  const rareCardsList = getCards(data, "rare");
+  const epicCardsList = getCards(data, "epic");
+  const legendaryCardsList = getCards(data, "legendary");
+  const championCardsList = getCards(data, "champion");
+
+  // total cards element in html
+  const totalCards = document.querySelector(".js-total-cards");
+
 
 
   // if when loading, drown down shows the rarities
@@ -51,6 +64,7 @@ export function changeDropdown(data){
 
     if(dropdopwn.value==="common"){
 
+      totalCards.textContent = commonCardsList.length;
       
 
       createButtons("2", buttonsContainer);
@@ -99,6 +113,8 @@ export function changeDropdown(data){
 
     }else if(dropdopwn.value === "rare"){
 
+      totalCards.textContent = rareCardsList.length;
+
       createButtons("2", buttonsContainer)
       const firstButton = document.getElementsByClassName("js-button-page")[0];
 
@@ -129,6 +145,9 @@ export function changeDropdown(data){
 
 
     }else if(dropdopwn.value === "epic"){
+
+      totalCards.textContent = epicCardsList.length;
+
       createButtons("3", buttonsContainer);
       const firstButton = document.getElementsByClassName("js-button-page")[0];
       console.log(dropdopwn.value);
@@ -155,6 +174,9 @@ export function changeDropdown(data){
       })
       
     }else if(dropdopwn.value === "legendary"){
+
+      totalCards.textContent = legendaryCardsList.length;
+
       createButtons("2", buttonsContainer);
       const firstButton = document.getElementsByClassName("js-button-page")[0];
       console.log(dropdopwn.value);
@@ -178,6 +200,9 @@ export function changeDropdown(data){
       
 
     }else if(dropdopwn.value === "champion"){
+
+      totalCards.textContent = championCardsList.length;
+
       createButtons("1", buttonsContainer);
       const firstButton = document.getElementsByClassName("js-button-page")[0];
       console.log(dropdopwn.value)
