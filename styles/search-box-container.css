@@ -1,0 +1,84 @@
+
+.card-collection-name-container{
+  height: 95px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+.card-collection-name{
+  font-size: 30px;
+}
+
+.total-cards-container{
+  background-color: var(--secondary-color);
+  padding: 15px 20px;
+  border: 2px solid var(--secondary-light-color);
+  border-radius: 10px;
+}
+
+.filter-image{
+  height: 20px;
+}
+
+.search-box-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right, var(--secondary-color), var(--tertiary-color), var(--secondary-color));
+  padding: 30px 30px;
+
+  border: 2px solid var(--tertiary-light-color);
+  border-radius: 10px;
+
+  position: relative;
+}
+
+.search-box-container input{
+  width: 100%;
+  margin-right: 30px;
+  padding: 15px 0px;
+  background-color: var(--secondary-color);
+
+  /* border */
+  border: 2px solid var(--secondary-light-color);
+  border-radius: 8px;
+  padding-left: 30px;
+  font-size: 16px;
+  caret-color: white;
+  color: white;
+}
+
+.search-box::placeholder{
+  color: rgb(155, 147, 133);
+}
+
+.search-box:focus{
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.right-section-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.search-image{
+  height: 19px;
+  position: absolute;
+  left: 38px;
+}
+
+/* drop down */
+.dropdown{
+  padding: 15px 15px;
+  background-color: var(--secondary-color);
+  color: white;
+  font-size: 15px;
+  border: 2px solid var(--secondary-light-color);
+  border-radius: 10px;
+  margin-left: 7px;
+}

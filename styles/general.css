@@ -1,0 +1,40 @@
+
+/* general styles */
+
+*{
+  font-family: sans-serif;
+  padding: 0;
+  margin: 0;
+
+}
+
+/* variables */
+
+:root {
+  --primary-color: #f0b100;
+  
+  --secondary-color: #46268b;
+  --secondary-light-color: #6b4bb8;
+
+  --tertiary-color: #30348d;
+  --tertiary-light-color: #5b61b8;
+
+  --gray-blur-color: rgb(204, 204, 204);
+
+  /* padding left and right */
+  --left-right-space: 35px;
+;
+}
+
+body{
+  background: linear-gradient(to bottom, #46268b, #30348d, #46268b);
+}
+
+main {
+  padding-top: 75px;
+  z-index: -1000;
+  padding-top: 80px;
+  padding-bottom: 20px;
+  padding-right: var(--left-right-space);
+  padding-left: var(--left-right-space);
+}

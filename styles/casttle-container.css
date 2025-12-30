@@ -1,0 +1,15 @@
+
+.casttle-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.casttle-image{
+  height: 400px;
+  width: 100%;
+  object-fit: cover;
+  border: 3px solid var(--primary-color);
+  border-radius: 20px;
+}

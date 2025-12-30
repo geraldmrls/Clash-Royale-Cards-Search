@@ -1,0 +1,167 @@
+
+/* cards container */
+
+.cards-grid{
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, 
+    minmax(200px, 1fr)
+  );
+  column-gap:20px;
+  row-gap: 25px;
+}
+
+/* card */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 100%;
+  padding: 0px 10px 10px 10px;
+
+  border: 3px solid var(--primary-color);
+  border-radius: 10px;
+
+  box-sizing: border-box; /* IMPORTANT */
+  position: relative;
+}
+
+
+.card-image{
+  object-fit: cover;
+  width: auto;
+  height: auto;
+  max-width: 65%;
+  display: inline-block;
+}
+
+
+.card-name-level-container{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.card-stats{
+  width: 100%;
+}
+
+.card-rarity{
+  margin-top: 25px;
+  text-align: center;
+  color: white;
+  font-size: 18px;
+}
+
+/* common */
+.rarity-common {
+  background: linear-gradient(
+    to top,
+    #1b2430,
+    #4b5b70
+  );
+  box-shadow: 0 8px 10px #4b5b70;
+}
+
+/* rare */
+.rarity-rare {
+  background: linear-gradient(
+    to top,
+    #6a2b00,
+    #ff6a00
+  );
+  box-shadow: 0 8px 10px #ff6a00;
+
+}
+
+/* epic */
+
+.rarity-epic {
+  background: linear-gradient(
+    to top,
+    #3a1b6f,
+    #7a3fd1
+  );
+  box-shadow: 0 8px 10px #7a3fd1;
+}
+
+
+/* legendary */
+.rarity-legendary {
+  background: linear-gradient(
+    to top,
+    #b34700,
+    #ff9c00
+  );
+    box-shadow: 0 8px 10px #ff9c00;
+
+}
+
+
+/* champion */
+.rarity-champion {
+  background: linear-gradient(
+    to top,
+    #4a1a7f,
+    #f5c400
+  );
+    box-shadow: 0 8px 10px #f5c400;
+
+}
+
+.rarity-champion,
+.rarity-common,
+.rarity-epic,
+.rarity-legendary,
+.rarity-rare{
+  transition: 
+    transform 0.3s ease;
+  
+
+}
+
+
+.rarity-champion:hover,
+.rarity-common:hover,
+.rarity-epic:hover,
+.rarity-legendary:hover,
+.rarity-rare:hover{
+  transform: scale(1.05);
+  box-shadow:inset;
+}
+
+/* card level span */
+
+.card-level{
+  background-color: #155dfc;
+  color: white;
+  padding: 3px 5px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.card-name{
+  color: white;
+  font-size: 17px;
+}
+
+/* card elixir cost */
+.card-elixir-cost{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 35px;
+  width: 35px;
+  background-color: #870fdd;
+  border-radius: 50%;
+  text-align: center;
+  border:3px solid var(--secondary-light-color);
+  position: absolute;
+  top: -15px;
+  right: -20px;
+  color: white;
+  font-weight: bold;
+}
+

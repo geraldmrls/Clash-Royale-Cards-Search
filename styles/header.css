@@ -1,0 +1,78 @@
+
+header{
+  background: linear-gradient(
+    to right,
+    rgba(70, 38, 139, 0.7),
+    rgba(48, 52, 141, 0.7)
+  );
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  border-bottom-width: 5px;
+  border-bottom-color: var(--primary-color);
+  border-bottom-style: solid;
+  flex-wrap: wrap;
+
+
+  backdrop-filter: blur(8px) saturate(130%);
+  -webkit-backdrop-filter: blur(8px) saturate(130%);
+
+  z-index: 1000;
+  box-sizing: content-box;
+  padding: 0px var(--left-right-space);
+}
+
+/* left section */
+
+.clash-royale-logo{
+  height: 50px;
+}
+
+.left-section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.clash-royale-title-container{
+  margin-left: 10px;
+}
+
+.clash-royale-title{
+  font-size: 25px;
+  color: white;
+}
+
+.battle-arena-tag{
+  color: rgb(204, 204, 204);
+  margin-top: 3px;
+}
+
+/* right section */
+
+
+.trophy-button,
+.gem-button{
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+
+}
+
+.trophy-button {
+  margin-right: 5px;
+  background-color: var(--secondary-color);
+  border: 3px solid var(--secondary-light-color);
+}
+
+
+.gem-button {
+  background-color: var(--tertiary-color);
+  border: 3px solid var(--tertiary-light-color);
+}

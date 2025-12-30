@@ -1,0 +1,85 @@
+
+@media (width >= 0px) and (width <=767px){
+
+  /* header */
+  header{
+    height: 80px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .right-section{
+    display: none;
+  }
+
+  /* basic stats */
+  .basic-statistics-section {
+    display: none;
+    grid-template-columns: repeat(2, 1fr);
+    place-items: center;
+    row-gap: 15px;
+  }
+
+
+  .basic-statistics-containers{
+    height: 100px;
+    width: 135px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 0px;
+    padding: 0px 5px;
+  }
+
+  /* image casstle */
+  .casttle-image{
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+    border-radius: 20px;
+  }
+
+  /* sarch section */
+
+  .card-collection-name{
+    font-size: 25px;
+  }
+
+  .search-box-container{
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+  }
+
+  .search-box-container input{
+    margin: 0;
+    position: relative;
+    margin-bottom: 10px;
+  }
+
+  .search-image{
+    top: 46px;
+    position: absolute;
+    z-index: 10000;
+  }
+
+  .filter-image{
+    display: none;
+  }
+
+  /* cards grid */
+  .cards-grid{
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(
+      auto-fit, 
+      minmax(100px, 1fr)
+    );
+    column-gap:20px;
+    row-gap: 25px;
+  }
+}

@@ -1,0 +1,147 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clash Royale</title>
+  <link rel="stylesheet" href="./styles/general.css">
+  <link rel="stylesheet" href="./styles/header.css">
+  <link rel="stylesheet" href="./styles/basic-statistics.css">
+  <link rel="stylesheet" href="./styles/casttle-container.css">
+  <link rel="stylesheet" href="./styles/search-box-container.css">
+  <link rel="stylesheet" href="./styles/cards-contianer.css">
+  <link rel="stylesheet" href="./styles/buttons.css">
+
+
+  <!-- responsive desing -->
+  <link rel="stylesheet" href="./styles/responsive styles/mobile.css">
+</head>
+<body>
+
+  <header>
+    <section class="left-section">
+      <img src="./svg/clashroyale-svgrepo-com.svg" class="clash-royale-logo">
+      <div class="clash-royale-title-container">
+        <p class="clash-royale-title">CLASH ROYALE</p>
+        <p class="battle-arena-tag">Battle Arena</p>
+      </div>
+    </section>
+
+    <section class="right-section">
+      <button class="trophy-button">🏆 4500</button>
+      <button class="gem-button">💎 1250</button>
+    </section>
+  </header>
+
+  <main>
+    <section class="basic-statistics-section"> 
+
+      <div class="basic-statistics-containers">
+        <img src="./svg/trophy.svg" class="trophy-image">
+        <div>
+          <p class="trophies-name">Trophies</p>
+          <p>4500</p>
+        </div>
+      </div>
+
+      <div class="basic-statistics-containers">
+        <img src="./svg/flash.svg" class="flash-image">
+        <div>
+          <p class="level-name">Level</p>
+          <p>12</p>
+        </div>
+      </div>
+
+      <div class="basic-statistics-containers">
+        <img src="./svg/swords.svg" class="swords-image">
+
+        <div>
+          <p class="wins-name"></p>
+          <p>1234</p>
+        </div>
+      </div>
+
+      <div class="basic-statistics-containers">
+        <img src="./svg/bullseye.svg" class="bullseye-image">
+        <div>
+          <p class="bullseye-name">Win Rate</p>
+          <p>62%</p>
+        </div>
+        
+      </div>
+
+    </section>
+
+    <!-- background image -->
+    <div class="casttle-container">
+      <img class="casttle-image" src="./images/casttle.jpg" alt="casttle">
+
+    </div>
+
+    <div class="card-collection-name-container">
+      <p class="card-collection-name">Card Collection</p>
+
+
+      <div class="total-cards-container js-total-cards-container">
+        
+        <span class="js-current-displayed-cards">
+          15</span>/
+
+        <span class="total-cards js-total-cards">
+          121 
+        </span> Cards
+      </div>
+
+    </div>
+
+    <!-- search box container -->
+
+    <div class="search-box-container">
+      <img class="search-image" src="./svg/search.svg" alt="search">
+      <input class="search-box" type="Search cards by name" placeholder="Search cards by name">
+      
+      <div class="right-section-container">
+        <img class="filter-image" src="./svg/filter.svg" alt="filter">
+
+        <!-- drop down menu -->
+        <select id="rarity" name="rarity" class="dropdown js-dropdown">
+          <option value="all rarities">All Rarities</option>
+          <option value="common">Common</option>
+          <option value="rare">Rare</option>
+          <option value="epic">Epic</option>
+          <option value="legendary">Legendary</option>
+          <option value="champion">Champion</option>
+        </select>
+
+
+
+      </div>
+    </div>
+
+    <!-- cards -->
+    <div class="cards-grid js-cards-grid">
+      <!-- generate by js -->
+    </div>
+
+    <div class="buttons-container js-buttons-container">
+      <button class="js-button-page">1</button>
+      
+      <button class="js-button-page">2</button>
+      
+      <button class="js-button-page">3</button>
+      
+      <button class="js-button-page">4</button>
+      
+      <button class="js-button-page">5</button>
+      
+      <button class="js-button-page">6</button>
+      
+      <button class="js-button-page">7</button>
+      
+      <button class="js-button-page">8</button>
+    </div>
+
+  </main>
+  
+  <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>
